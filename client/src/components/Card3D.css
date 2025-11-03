@@ -1,0 +1,17 @@
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.1s ease-out;
+  will-change: transform;
+}
+
+.card-3d * {
+  transform-style: preserve-3d;
+}
+
+/* Ensure cards maintain their structure during 3D transforms */
+.skill-item-wrapper,
+.contact-item-wrapper,
+.contact-form-wrapper {
+  transform-style: preserve-3d;
+}
+
