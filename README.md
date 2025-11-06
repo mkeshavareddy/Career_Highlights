@@ -142,12 +142,24 @@ Update the following files to customize your portfolio:
 
 ## Deployment
 
-### Frontend (Netlify, Vercel, etc.)
+### Render.com (Recommended - Full Stack)
+This project includes a `render.yaml` configuration file for easy deployment:
+
+1. Push your code to GitHub
+2. Connect your repository to Render
+3. Render will automatically detect the `render.yaml` configuration
+4. Set the `MONGODB_URI` environment variable in Render dashboard
+5. Deploy!
+
+**Important**: The build outputs to `client/dist/` directory (Vite default)
+
+### Frontend Only (Netlify, Vercel, etc.)
 1. Build the React app: `npm run build`
-2. Deploy the `client/build` folder
+2. Deploy the `client/dist` folder (NOT `client/build`)
+3. Set publish directory to: `client/dist`
 
 ### Backend (Heroku, Railway, etc.)
-1. Set environment variables
+1. Set environment variables (MONGODB_URI, NODE_ENV=production)
 2. Deploy the root directory
 3. Update MongoDB connection string
 
